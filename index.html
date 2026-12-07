@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b14">
+<meta name="description" content="Website pribadi FYZXSTR — tentang saya, aktivitas, galeri, dan kontak.">
+<title>FYZXSTR — Personal Website</title>
+<style>
+:root{--bg:#080b14;--panel:#111827;--muted:#9ca3af;--text:#f8fafc;--blue:#60a5fa;--line:#263244}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#14233e 0,transparent 38%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
+.logo{font-weight:900;letter-spacing:3px;font-size:1.25rem}.logo span{color:var(--blue)}
+.links{display:flex;gap:22px;color:#cbd5e1;font-size:.92rem}.links a:hover{color:var(--blue)}
+.hero{min-height:72vh;display:grid;align-content:center;padding:75px 0}
+.eyebrow{color:var(--blue);letter-spacing:3px;font-size:.78rem;font-weight:800}
+h1{font-size:clamp(3rem,10vw,6.5rem);line-height:.98;letter-spacing:-4px;margin:18px 0}
+h1 span{color:var(--blue)}.intro{max-width:580px;color:#cbd5e1;font-size:1.08rem}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{padding:12px 19px;border-radius:12px;border:1px solid #385071;background:#17243a;font-weight:700}.btn.primary{background:var(--blue);color:#07111f;border-color:var(--blue)}
+section{padding:54px 0}.section-title{font-size:1.8rem;margin:0 0 20px}.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:linear-gradient(145deg,#141e30,#0e1420);border:1px solid var(--line);border-radius:18px;padding:22px}
+.card h3{margin:8px 0}.symbol{font-size:1.6rem}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.tile{min-height:150px;border-radius:18px;border:1px dashed #49617f;background:linear-gradient(135deg,#14243b,#0b1220);display:grid;place-items:center;text-align:center;padding:20px;color:#cbd5e1}
+.contact{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.88rem}
+@media(max-width:650px){.links{gap:12px;font-size:.78rem}.grid{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}h1{letter-spacing:-2px}.hero{min-height:65vh}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><a class="logo" href="#">FYZX<span>STR</span>.</a><div class="links"><a href="#about">About</a><a href="#activity">Aktivitas</a><a href="#gallery">Galeri</a><a href="#contact">Kontak</a></div></nav>
+<main>
+<div class="hero">
+<div class="eyebrow">PERSONAL WEBSITE · WELCOME</div>
+<h1>HELLO,<br>I'M <span>FYZXSTR.</span></h1>
+<p class="intro">Selamat datang di ruang digital saya. Ini adalah tempat untuk mengenal saya, melihat aktivitas, dan menyimpan momen favorit.</p>
+<div class="actions"><a class="btn primary" href="#about">Kenali Saya</a><a class="btn" href="#gallery">Lihat Galeri</a></div>
+</div>
+<section id="about"><h2 class="section-title">About Me</h2><div class="card"><p class="muted">Halo! Saya FYZXSTR. Website ini adalah halaman pribadi saya. Saya suka belajar hal baru, mencoba berbagai hal, dan mengabadikan momen. Bagian ini bisa kamu ubah dengan biodata dan cerita versimu sendiri.</p></div></section>
+<section id="activity"><h2 class="section-title">My Interests</h2><div class="grid"><article class="card"><div class="symbol">🏐</div><h3>Volleyball</h3><p class="muted">Olahraga, latihan, dan bermain bersama teman.</p></article><article class="card"><div class="symbol">📷</div><h3>Photography</h3><p class="muted">Mengabadikan momen dan hal menarik di sekitar.</p></article><article class="card"><div class="symbol">💻</div><h3>Technology</h3><p class="muted">Belajar teknologi dan membuat sesuatu di dunia digital.</p></article></div></section>
+<section id="gallery"><h2 class="section-title">My Gallery</h2><div class="gallery"><div class="tile">📸<br>Tambahkan foto favorit di sini</div><div class="tile">🌙<br>Tambahkan momen lainnya di sini</div></div></section>
+<section id="contact"><div class="card contact"><div><h2 class="section-title">Let's Connect</h2><p class="muted">Temukan saya melalui media sosial.</p></div><a class="btn primary" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a></div></section>
+</main>
+<footer>© <span id="year"></span> FYZXSTR. Dibuat dengan semangat.</footer>
+</div>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
