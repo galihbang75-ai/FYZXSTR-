@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070b16">
+<meta name="description" content="FYZXSTR — personal space, interests and moments.">
+<title>FYZXSTR — Personal Space</title>
+<style>
+:root{--bg:#070b16;--panel:#10182a;--line:#263653;--txt:#f4f7ff;--muted:#a6b2c8;--accent:#70c7ff;--accent2:#a78bfa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 15% 5%,#19365a88,transparent 35%),radial-gradient(ellipse at 90% 40%,#39265a55,transparent 32%),linear-gradient(180deg,#070b16,#0a1020)}
+a{color:inherit;text-decoration:none}.container{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#070b16d9;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:950;letter-spacing:3px;font-size:1.2rem}.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:25px;font-size:.9rem;color:var(--muted)}.navlinks a:hover{color:var(--accent)}
+.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px}
+.hero{min-height:650px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px;padding:75px 0}
+.tag{display:inline-flex;align-items:center;gap:9px;border:1px solid #70c7ff55;background:#70c7ff12;color:#b9e7ff;border-radius:99px;padding:7px 13px;font-size:.75rem;letter-spacing:1.5px;font-weight:800}
+.dot{width:7px;height:7px;background:#65e6b1;border-radius:50%;box-shadow:0 0 12px #65e6b1}
+h1{font-size:clamp(3.6rem,9vw,7rem);line-height:.92;letter-spacing:-.07em;margin:25px 0 20px}h1 span{background:linear-gradient(100deg,var(--accent),var(--accent2));color:transparent;background-clip:text}
+.lead{color:var(--muted);font-size:1.08rem;max-width:550px}
+.buttons{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-block;padding:12px 19px;border-radius:12px;border:1px solid var(--line);font-weight:750;font-size:.92rem;transition:.2s}.btn.primary{background:linear-gradient(100deg,var(--accent),#a5a5ff);border:0;color:#07101e}.btn:hover{transform:translateY(-3px)}
+.visual{min-height:380px;border:1px solid #ffffff20;border-radius:30px;background:linear-gradient(145deg,#152744,#11172c 60%,#241b3c);position:relative;overflow:hidden;display:grid;place-items:center;box-shadow:0 30px 90px #0008}
+.visual:before,.visual:after{content:"";position:absolute;border:1px solid #ffffff20;border-radius:50%;width:310px;height:310px}.visual:after{width:220px;height:220px}
+.orb{width:170px;height:170px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#d9f5ff,#70c7ff 35%,#7568d9 75%);box-shadow:0 0 80px #70c7ff88;z-index:1;animation:float 5s ease-in-out infinite}
+.visual-label{position:absolute;bottom:24px;left:25px;color:#dceaff;font-size:.78rem;letter-spacing:2px}
+@keyframes float{50%{transform:translateY(-13px)}}
+section{padding:75px 0}.kicker{color:var(--accent);font-size:.75rem;letter-spacing:3px;font-weight:850}.heading{font-size:2.1rem;letter-spacing:-1px;margin:7px 0 25px}
+.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:25px}.panel,.card{background:linear-gradient(145deg,#121d32dd,#0d1424dd);border:1px solid var(--line);border-radius:22px;padding:26px}.about-mark{font-size:3rem;font-weight:950;letter-spacing:-4px;color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{transition:.25s}.card:hover{transform:translateY(-5px);border-color:#70c7ff88}.icon{font-size:1.8rem}.card h3{margin:12px 0 5px}.card p,.panel p{color:var(--muted);margin:0}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.gallery-item{height:190px;border-radius:18px;border:1px dashed #49617d;background:linear-gradient(135deg,#172b49,#17162e);display:grid;place-items:center;text-align:center;color:#c6d5eb;padding:15px}
+.contact{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:linear-gradient(110deg,#142944,#211c3b);border:1px solid #486080;border-radius:24px;padding:30px}
+footer{padding:28px 0;border-top:1px solid #ffffff16;color:var(--muted);font-size:.85rem}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:65px 0;min-height:auto}.visual{min-height:290px}.about{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.navlinks{display:none}.menu{display:block}section{padding:55px 0}}
+@media(max-width:420px){.gallery{grid-template-columns:1fr}h1{font-size:3.7rem}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+<a class="brand" href="#">FYZX<span>STR</span>.</a>
+<div class="navlinks"><a href="#about">About</a><a href="#interests">Interests</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></div>
+<button class="menu" onclick="document.querySelector('.navlinks').style.display=document.querySelector('.navlinks').style.display==='flex'?'none':'flex'">Menu</button>
+</nav></div></header>
+<main class="container">
+<div class="hero">
+<div><div class="tag"><i class="dot"></i> PERSONAL WEBSITE</div>
+<h1>HELLO,<br>I'M <span>FYZXSTR.</span></h1>
+<p class="lead">Welcome to my little corner on the internet. A place to share my story, interests, and favorite moments.</p>
+<div class="buttons"><a class="btn primary" href="#about">Explore More ↗</a><a class="btn" href="#gallery">View Gallery</a></div></div>
+<div class="visual"><div class="orb"></div><div class="visual-label">MY DIGITAL SPACE · EST. 2026</div></div>
+</div>
+<section id="about"><div class="kicker">01 / ABOUT</div><h2 class="heading">A little about me.</h2><div class="about"><div class="panel"><div class="about-mark">F.</div><p>GET TO KNOW ME</p></div><div class="panel"><p>Halo! Saya FYZXSTR. Ini adalah website pribadi saya untuk berbagi cerita, minat, dan momen yang berkesan. Saya senang belajar hal baru, mengeksplorasi teknologi, dan terus mengembangkan diri. Bagian ini bisa kamu ubah menjadi biodata versimu sendiri.</p></div></div></section>
+<section id="interests"><div class="kicker">02 / INTERESTS</div><h2 class="heading">Things I enjoy.</h2><div class="cards">
+<article class="card"><div class="icon">🏐</div><h3>Volleyball</h3><p>Olahraga, latihan, dan menikmati permainan bersama teman.</p></article>
+<article class="card"><div class="icon">📸</div><h3>Photography</h3><p>Mengabadikan suasana dan momen menarik di sekitar.</p></article>
+<article class="card"><div class="icon">⌘</div><h3>Technology</h3><p>Belajar hal digital dan mencoba membuat sesuatu yang baru.</p></article>
+</div></section>
+<section id="gallery"><div class="kicker">03 / GALLERY</div><h2 class="heading">Moments & memories.</h2><div class="gallery"><div class="gallery-item">📷<br>Tambahkan foto pertama</div><div class="gallery-item">🌌<br>Tambahkan foto kedua</div><div class="gallery-item">✨<br>Tambahkan foto ketiga</div></div></section>
+<section id="contact"><div class="contact"><div><div class="kicker">04 / CONTACT</div><h2 class="heading" style="margin-bottom:5px">Let's connect.</h2><p style="color:var(--muted);margin:0">Find me on social media.</p></div><a class="btn primary" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram ↗</a></div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> FYZXSTR. Made with curiosity.</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
